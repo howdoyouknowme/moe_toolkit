@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moe-toolkit"
+version = "0.1.0"
+description = "Inspect, extract and trace local MoE checkpoints"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.5", "safetensors>=0.5", "numpy>=1.26"]
+
+[project.optional-dependencies]
+models = ["transformers==4.51.3"]
+dev = [
+    "pytest==9.2.0",
+    "hypothesis==6.179.0",
+    "ruff==0.17.8",
+    "mypy==2.5.0",
+    "pyright==1.1.414",
+    "flake8==7.5.0",
+    "wemake-python-styleguide==1.9.1",
+]
+bench = ["psutil>=6"]
+
+[project.scripts]
+moe-tool = "moe_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["moe_toolkit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 79
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[tool.pyright]
+pythonVersion = "3.11"
+typeCheckingMode = "strict"

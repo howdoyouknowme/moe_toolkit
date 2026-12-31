@@ -1,0 +1,267 @@
+moe_toolkit\__init__.py:0:1: WPS412 Found `__init__.py` module with logic
+moe_toolkit\__init__.py:12:1: WPS410 Found wrong metadata variable: __all__
+moe_toolkit\benchmark.py:0:1: WPS201 Found module with too many imports: 19 > 12
+moe_toolkit\benchmark.py:28:5: WPS110 Found wrong variable name: result
+moe_toolkit\benchmark.py:37:39: WPS432 Found magic number: 0.95
+moe_toolkit\benchmark.py:43:1: WPS210 Found too many local variables: 24 > 5
+moe_toolkit\benchmark.py:43:1: WPS231 Found function with too much cognitive complexity: 15 > 12
+moe_toolkit\benchmark.py:53:5: WPS347 Found vague import that may cause confusion: F
+moe_toolkit\benchmark.py:53:5: WPS111 Found too short name: F < 2
+moe_toolkit\benchmark.py:57:18: WPS432 Found magic number: 30
+moe_toolkit\benchmark.py:74:9: WPS221 Found line with high Jones Complexity: 16 > 14
+moe_toolkit\benchmark.py:74:9: WPS111 Found too short name: x < 2
+moe_toolkit\benchmark.py:76:9: WPS430 Found nested function: direct
+moe_toolkit\benchmark.py:86:9: WPS430 Found nested function: measure
+moe_toolkit\benchmark.py:118:28: WPS432 Found magic number: 64
+moe_toolkit\benchmark.py:119:17: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\benchmark.py:119:17: WPS110 Found wrong variable name: data
+moe_toolkit\benchmark.py:119:44: WPS432 Found magic number: 64
+moe_toolkit\benchmark.py:133:1: WPS210 Found too many local variables: 8 > 5
+moe_toolkit\benchmark.py:153:18: WPS432 Found magic number: 30
+moe_toolkit\benchmark.py:164:5: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\benchmark.py:167:5: WPS431 Found nested class: MemoryWriter
+moe_toolkit\benchmark.py:175:5: WPS430 Found nested function: forward
+moe_toolkit\benchmark.py:184:5: WPS430 Found nested function: measure
+moe_toolkit\bundle.py:0:1: WPS232 Found module cognitive complexity that is too high: 8.8 > 8
+moe_toolkit\bundle.py:0:1: WPS201 Found module with too many imports: 14 > 12
+moe_toolkit\bundle.py:0:1: WPS202 Found too many module members: 12 > 7
+moe_toolkit\bundle.py:21:1: WPS235 Found too many imported names from a module: 10 > 8
+moe_toolkit\bundle.py:45:5: WPS229 Found too long ``try`` body length: 3 > 1
+moe_toolkit\bundle.py:68:1: WPS210 Found too many local variables: 8 > 5
+moe_toolkit\bundle.py:68:1: WPS231 Found function with too much cognitive complexity: 17 > 12
+moe_toolkit\bundle.py:89:21: WPS226 Found string literal over-use: 'name' 10 > 3
+moe_toolkit\bundle.py:93:21: WPS226 Found string literal over-use: 'shape' 4 > 3
+moe_toolkit\bundle.py:94:21: WPS226 Found string literal over-use: 'dtype' 4 > 3
+moe_toolkit\bundle.py:95:21: WPS226 Found string literal over-use: 'source' 8 > 3
+moe_toolkit\bundle.py:101:1: WPS210 Found too many local variables: 11 > 5
+moe_toolkit\bundle.py:112:5: WPS221 Found line with high Jones Complexity: 17 > 14
+moe_toolkit\bundle.py:112:61: WPS111 Found too short name: e < 2
+moe_toolkit\bundle.py:115:63: WPS226 Found string literal over-use: 'loader.py' 5 > 3
+moe_toolkit\bundle.py:117:23: WPS226 Found string literal over-use: 'weights.safetensors' 9 > 3
+moe_toolkit\bundle.py:119:53: WPS110 Found wrong variable name: item
+moe_toolkit\bundle.py:121:17: WPS110 Found wrong variable name: info
+moe_toolkit\bundle.py:127:21: WPS226 Found string literal over-use: 'manifest.json' 4 > 3
+moe_toolkit\bundle.py:131:17: WPS226 Found string literal over-use: 'entries' 8 > 3
+moe_toolkit\bundle.py:132:17: WPS226 Found string literal over-use: 'weights_digest' 5 > 3
+moe_toolkit\bundle.py:140:1: WPS238 Found too many raises in a function: 5 > 3
+moe_toolkit\bundle.py:140:1: WPS210 Found too many local variables: 8 > 5
+moe_toolkit\bundle.py:140:1: WPS231 Found function with too much cognitive complexity: 17 > 12
+moe_toolkit\bundle.py:161:9: WPS110 Found wrong variable name: info
+moe_toolkit\bundle.py:162:9: WPS221 Found line with high Jones Complexity: 16 > 14
+moe_toolkit\bundle.py:179:5: WPS501 Found `finally` in `try` block without `except`
+moe_toolkit\bundle.py:179:5: WPS229 Found too long ``try`` body length: 2 > 1
+moe_toolkit\bundle.py:195:1: WPS210 Found too many local variables: 15 > 5
+moe_toolkit\bundle.py:195:1: WPS231 Found function with too much cognitive complexity: 22 > 12
+moe_toolkit\bundle.py:217:49: WPS110 Found wrong variable name: item
+moe_toolkit\bundle.py:222:21: WPS110 Found wrong variable name: value
+moe_toolkit\bundle.py:224:21: WPS110 Found wrong variable name: value
+moe_toolkit\bundle.py:226:21: WPS110 Found wrong variable name: value
+moe_toolkit\bundle.py:229:17: WPS110 Found wrong variable name: value
+moe_toolkit\bundle.py:238:17: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\bundle.py:240:44: E203 whitespace before ':'
+moe_toolkit\bundle.py:256:1: WPS210 Found too many local variables: 11 > 5
+moe_toolkit\bundle.py:256:1: WPS231 Found function with too much cognitive complexity: 14 > 12
+moe_toolkit\bundle.py:266:13: WPS110 Found wrong variable name: info
+moe_toolkit\bundle.py:274:25: WPS220 Found too deep nesting: 24 > 20
+moe_toolkit\bundle.py:275:25: WPS220 Found too deep nesting: 24 > 20
+moe_toolkit\bundle.py:276:29: WPS220 Found too deep nesting: 28 > 20
+moe_toolkit\bundle.py:277:25: WPS220 Found too deep nesting: 24 > 20
+moe_toolkit\bundle.py:281:1: WPS238 Found too many raises in a function: 5 > 3
+moe_toolkit\bundle.py:281:1: WPS210 Found too many local variables: 12 > 5
+moe_toolkit\bundle.py:281:1: WPS231 Found function with too much cognitive complexity: 16 > 12
+moe_toolkit\bundle.py:291:5: WPS110 Found wrong variable name: data
+moe_toolkit\bundle.py:295:47: WPS111 Found too short name: e < 2
+moe_toolkit\bundle.py:298:19: WPS111 Found too short name: k < 2
+moe_toolkit\bundle.py:298:22: WPS111 Found too short name: v < 2
+moe_toolkit\bundle.py:299:13: WPS111 Found too short name: e < 2
+moe_toolkit\bundle.py:319:43: WPS111 Found too short name: e < 2
+moe_toolkit\cli.py:0:1: WPS201 Found module with too many imports: 14 > 12
+moe_toolkit\cli.py:21:1: WPS210 Found too many local variables: 11 > 5
+moe_toolkit\cli.py:21:1: WPS213 Found too many expressions: 33 > 9
+moe_toolkit\cli.py:28:26: WPS226 Found string literal over-use: 'checkpoint' 6 > 3
+moe_toolkit\cli.py:34:25: WPS226 Found string literal over-use: '--output' 5 > 3
+moe_toolkit\cli.py:52:48: WPS226 Found string literal over-use: 'store_true' 4 > 3
+moe_toolkit\cli.py:59:60: WPS432 Found magic number: 256
+moe_toolkit\cli.py:89:1: WPS212 Found too many return statements: 9 > 5
+moe_toolkit\cli.py:89:1: WPS210 Found too many local variables: 6 > 5
+moe_toolkit\cli.py:89:1: WPS231 Found function with too much cognitive complexity: 14 > 12
+moe_toolkit\cli.py:103:34: WPS110 Found wrong variable name: value
+moe_toolkit\cli.py:109:55: WPS110 Found wrong variable name: value
+moe_toolkit\cli.py:113:59: WPS111 Found too short name: r < 2
+moe_toolkit\cli.py:119:13: WPS226 Found string literal over-use: 'output' 5 > 3
+moe_toolkit\cli.py:172:9: WPS474 Found import object collision: write_evaluation
+moe_toolkit\cli.py:195:9: WPS110 Found wrong variable name: result
+moe_toolkit\cli.py:196:5: WPS239 Found too many exceptions in `except` case: 6 > 3
+moe_toolkit\cli.py:204:9: WPS421 Found wrong function call: print
+moe_toolkit\cli.py:205:9: WPS363 Found `raise SystemExit`, instead of using `sys.exit`
+moe_toolkit\cli.py:206:5: WPS421 Found wrong function call: print
+moe_toolkit\execution.py:13:1: WPS458 Found imports collision: torch
+moe_toolkit\execution.py:13:1: WPS458 Found imports collision: torch
+moe_toolkit\execution.py:14:1: WPS347 Found vague import that may cause confusion: F
+moe_toolkit\execution.py:14:1: WPS111 Found too short name: F < 2
+moe_toolkit\execution.py:54:52: WPS110 Found wrong variable name: value
+moe_toolkit\execution.py:84:9: WPS110 Found wrong variable name: result
+moe_toolkit\execution.py:96:20: WPS504 Found negated condition
+moe_toolkit\execution.py:103:9: WPS110 Found wrong variable name: values
+moe_toolkit\execution.py:109:1: WPS210 Found too many local variables: 11 > 5
+moe_toolkit\execution.py:127:18: WPS110 Found wrong variable name: value
+moe_toolkit\execution.py:131:18: WPS110 Found wrong variable name: value
+moe_toolkit\execution.py:136:18: WPS110 Found wrong variable name: value
+moe_toolkit\execution.py:144:12: WPS504 Found negated condition
+moe_toolkit\experiments.py:0:1: WPS232 Found module cognitive complexity that is too high: 35.0 > 8
+moe_toolkit\experiments.py:11:1: WPS347 Found vague import that may cause confusion: F
+moe_toolkit\experiments.py:11:1: WPS111 Found too short name: F < 2
+moe_toolkit\experiments.py:26:1: WPS238 Found too many raises in a function: 6 > 3
+moe_toolkit\experiments.py:26:1: WPS210 Found too many local variables: 21 > 5
+moe_toolkit\experiments.py:26:1: WPS231 Found function with too much cognitive complexity: 68 > 12
+moe_toolkit\experiments.py:42:5: WPS110 Found wrong variable name: results
+moe_toolkit\experiments.py:44:30: WPS226 Found string literal over-use: 'changes' 4 > 3
+moe_toolkit\experiments.py:62:22: WPS478 Found non strict slice operation
+moe_toolkit\experiments.py:63:9: WPS221 Found line with high Jones Complexity: 23 > 14
+moe_toolkit\experiments.py:63:22: WPS478 Found non strict slice operation
+moe_toolkit\experiments.py:63:43: WPS478 Found non strict slice operation
+moe_toolkit\experiments.py:102:35: WPS478 Found non strict slice operation
+moe_toolkit\experiments.py:132:5: WPS328 Found useless node: with
+moe_toolkit\experiments.py:133:9: WPS420 Found wrong keyword: pass
+moe_toolkit\mapping.py:0:1: WPS232 Found module cognitive complexity that is too high: 15.3 > 8
+moe_toolkit\mapping.py:0:1: WPS202 Found too many module members: 10 > 7
+moe_toolkit\mapping.py:33:1: WPS407 Found mutable module constant
+moe_toolkit\mapping.py:83:1: WPS210 Found too many local variables: 10 > 5
+moe_toolkit\mapping.py:83:1: WPS231 Found function with too much cognitive complexity: 25 > 12
+moe_toolkit\mapping.py:99:13: WPS221 Found line with high Jones Complexity: 16 > 14
+moe_toolkit\mapping.py:100:58: WPS432 Found magic number: 1_000_000
+moe_toolkit\mapping.py:103:46: WPS111 Found too short name: i < 2
+moe_toolkit\mapping.py:108:1: WPS210 Found too many local variables: 7 > 5
+moe_toolkit\mapping.py:108:1: WPS231 Found function with too much cognitive complexity: 19 > 12
+moe_toolkit\mapping.py:117:5: WPS110 Found wrong variable name: result
+moe_toolkit\mapping.py:119:18: WPS110 Found wrong variable name: info
+moe_toolkit\mapping.py:137:12: WPS110 Found wrong variable name: info
+moe_toolkit\mapping.py:145:9: WPS504 Found negated condition
+moe_toolkit\mapping.py:166:1: WPS238 Found too many raises in a function: 7 > 3
+moe_toolkit\mapping.py:166:1: WPS210 Found too many local variables: 39 > 5
+moe_toolkit\mapping.py:166:1: WPS213 Found too many expressions: 12 > 9
+moe_toolkit\mapping.py:166:1: WPS231 Found function with too much cognitive complexity: 55 > 12
+moe_toolkit\mapping.py:186:80: E501 line too long (88 > 79 characters)
+moe_toolkit\mapping.py:189:12: WPS332 Found improper use of a walrus operator
+moe_toolkit\mapping.py:193:44: E203 whitespace before ':'
+moe_toolkit\mapping.py:208:41: WPS529 Found implicit `.get()` dict usage
+moe_toolkit\mapping.py:237:22: WPS204 Found overused expression: (index, index + 1); used 5 > 4
+moe_toolkit\mapping.py:237:30: WPS204 Found overused expression: index + 1; used 6 > 4
+moe_toolkit\mapping.py:237:54: WPS204 Found overused expression: (0, hidden); used 7 > 4
+moe_toolkit\mapping.py:313:32: WPS111 Found too short name: v < 2
+moe_toolkit\qualify.py:13:1: WPS210 Found too many local variables: 8 > 5
+moe_toolkit\qualify.py:22:35: WPS226 Found string literal over-use: 'moe_toolkit' 4 > 3
+moe_toolkit\qualify.py:33:5: WPS110 Found wrong variable name: results
+moe_toolkit\qualify.py:47:9: WPS363 Found `raise SystemExit`, instead of using `sys.exit`
+moe_toolkit\runtime.py:24:5: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\runtime.py:30:5: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\storage.py:0:1: WPS202 Found too many module members: 11 > 7
+moe_toolkit\storage.py:15:1: WPS407 Found mutable module constant
+moe_toolkit\storage.py:32:10: WPS527 Found not a tuple used as an argument
+moe_toolkit\storage.py:36:15: WPS110 Found wrong variable name: value
+moe_toolkit\storage.py:52:28: WPS110 Found wrong variable name: value
+moe_toolkit\storage.py:59:5: WPS110 Found wrong variable name: result
+moe_toolkit\storage.py:104:13: WPS226 Found string literal over-use: 'shape' 4 > 3
+moe_toolkit\storage.py:105:13: WPS226 Found string literal over-use: 'dtype' 4 > 3
+moe_toolkit\storage.py:110:24: WPS110 Found wrong variable name: data
+moe_toolkit\storage.py:121:1: WPS238 Found too many raises in a function: 5 > 3
+moe_toolkit\storage.py:121:1: WPS210 Found too many local variables: 15 > 5
+moe_toolkit\storage.py:121:1: WPS231 Found function with too much cognitive complexity: 26 > 12
+moe_toolkit\storage.py:129:40: WPS432 Found magic number: 100_000_000
+moe_toolkit\storage.py:131:9: WPS221 Found line with high Jones Complexity: 20 > 14
+moe_toolkit\storage.py:131:9: WPS110 Found wrong variable name: data
+moe_toolkit\storage.py:133:5: WPS110 Found wrong variable name: result
+moe_toolkit\storage.py:135:14: WPS110 Found wrong variable name: value
+moe_toolkit\storage.py:142:13: WPS222 Found a condition with too much logic: 8 > 4
+moe_toolkit\storage.py:143:20: WPS516 Found `type()` used to compare types
+moe_toolkit\storage.py:144:16: WPS516 Found `type()` used to compare types
+moe_toolkit\storage.py:145:16: WPS516 Found `type()` used to compare types
+moe_toolkit\storage.py:167:1: WPS210 Found too many local variables: 13 > 5
+moe_toolkit\storage.py:167:1: WPS231 Found function with too much cognitive complexity: 15 > 12
+moe_toolkit\storage.py:167:13: WPS110 Found wrong variable name: info
+moe_toolkit\storage.py:174:16: WPS228 Found too long compare: 3 > 2
+moe_toolkit\storage.py:179:12: WPS441 Found control variable used after block: start
+moe_toolkit\storage.py:179:21: WPS441 Found control variable used after block: stop
+moe_toolkit\storage.py:181:5: WPS221 Found line with high Jones Complexity: 20 > 14
+moe_toolkit\storage.py:181:42: E203 whitespace before ':'
+moe_toolkit\storage.py:181:51: WPS111 Found too short name: i < 2
+moe_toolkit\storage.py:183:5: WPS221 Found line with high Jones Complexity: 16 > 14
+moe_toolkit\storage.py:185:5: WPS221 Found line with high Jones Complexity: 19 > 14
+moe_toolkit\storage.py:185:52: WPS111 Found too short name: a < 2
+moe_toolkit\storage.py:185:55: WPS111 Found too short name: b < 2
+moe_toolkit\storage.py:188:28: WPS111 Found too short name: i < 2
+moe_toolkit\storage.py:191:9: WPS221 Found line with high Jones Complexity: 19 > 14
+moe_toolkit\storage.py:201:5: WPS110 Found wrong variable name: info
+moe_toolkit\storage.py:219:1: WPS210 Found too many local variables: 7 > 5
+moe_toolkit\storage.py:219:1: WPS234 Found overly complex annotation: 4 > 3
+moe_toolkit\storage.py:220:5: WPS221 Found line with high Jones Complexity: 16 > 14
+moe_toolkit\trace.py:0:1: WPS201 Found module with too many imports: 18 > 12
+moe_toolkit\trace.py:0:1: WPS202 Found too many module members: 12 > 7
+moe_toolkit\trace.py:16:1: WPS458 Found imports collision: torch
+moe_toolkit\trace.py:16:1: WPS458 Found imports collision: torch
+moe_toolkit\trace.py:17:1: WPS347 Found vague import that may cause confusion: F
+moe_toolkit\trace.py:17:1: WPS111 Found too short name: F < 2
+moe_toolkit\trace.py:52:1: WPS230 Found too many public instance attributes: 8 > 6
+moe_toolkit\trace.py:87:17: WPS226 Found string literal over-use: 'type' 6 > 3
+moe_toolkit\trace.py:100:13: WPS501 Found `finally` in `try` block without `except`
+moe_toolkit\trace.py:103:25: WPS220 Found too deep nesting: 24 > 20
+moe_toolkit\trace.py:112:62: WPS336 Found explicit string concatenation
+moe_toolkit\trace.py:114:5: WPS211 Found too many arguments: 10 > 5
+moe_toolkit\trace.py:162:9: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\trace.py:196:9: WPS234 Found overly complex annotation: 4 > 3
+moe_toolkit\trace.py:242:5: WPS211 Found too many arguments: 10 > 5
+moe_toolkit\trace.py:267:9: WPS234 Found overly complex annotation: 4 > 3
+moe_toolkit\trace.py:269:5: WPS210 Found too many local variables: 9 > 5
+moe_toolkit\trace.py:278:52: WPS111 Found too short name: v < 2
+moe_toolkit\trace.py:279:60: WPS111 Found too short name: v < 2
+moe_toolkit\trace.py:280:54: WPS111 Found too short name: v < 2
+moe_toolkit\trace.py:281:26: WPS111 Found too short name: i < 2
+moe_toolkit\trace.py:281:29: WPS110 Found wrong variable name: value
+moe_toolkit\trace.py:292:21: WPS111 Found too short name: i < 2
+moe_toolkit\trace.py:313:1: WPS230 Found too many public instance attributes: 10 > 6
+moe_toolkit\trace.py:316:5: WPS211 Found too many arguments: 7 > 5
+moe_toolkit\trace.py:345:13: WPS430 Found nested function: capture
+moe_toolkit\trace.py:359:5: WPS210 Found too many local variables: 24 > 5
+moe_toolkit\trace.py:359:5: WPS231 Found function with too much cognitive complexity: 43 > 12
+moe_toolkit\trace.py:369:27: WPS226 Found string literal over-use: 'mixtral' 6 > 3
+moe_toolkit\trace.py:392:25: WPS111 Found too short name: i < 2
+moe_toolkit\trace.py:392:29: WPS111 Found too short name: v < 2
+moe_toolkit\trace.py:402:9: WPS110 Found wrong variable name: result
+moe_toolkit\trace.py:412:13: WPS110 Found wrong variable name: value
+moe_toolkit\trace.py:416:9: WPS110 Found wrong variable name: result
+moe_toolkit\trace.py:420:13: WPS110 Found wrong variable name: result
+moe_toolkit\trace.py:450:1: WPS210 Found too many local variables: 9 > 5
+moe_toolkit\trace.py:450:1: WPS231 Found function with too much cognitive complexity: 25 > 12
+moe_toolkit\trace.py:455:5: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\trace.py:468:5: WPS229 Found too long ``try`` body length: 3 > 1
+moe_toolkit\trace.py:503:1: WPS211 Found too many arguments: 11 > 5
+moe_toolkit\trace.py:503:1: WPS238 Found too many raises in a function: 4 > 3
+moe_toolkit\trace.py:503:1: WPS210 Found too many local variables: 13 > 5
+moe_toolkit\trace.py:503:1: WPS231 Found function with too much cognitive complexity: 20 > 12
+moe_toolkit\trace.py:522:14: WPS504 Found negated condition
+moe_toolkit\trace.py:523:15: WPS504 Found negated condition
+moe_toolkit\trace.py:535:5: WPS221 Found line with high Jones Complexity: 21 > 14
+moe_toolkit\trace.py:535:59: WPS478 Found non strict slice operation
+moe_toolkit\trace.py:549:17: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\trace.py:550:21: WPS478 Found non strict slice operation
+moe_toolkit\trace.py:550:41: E203 whitespace before ':'
+moe_toolkit\trace.py:552:30: WPS478 Found non strict slice operation
+moe_toolkit\trace.py:552:50: E203 whitespace before ':'
+moe_toolkit\trace.py:561:17: WPS110 Found wrong variable name: result
+moe_toolkit\trace.py:569:41: WPS478 Found non strict slice operation
+moe_toolkit\trace.py:577:1: WPS210 Found too many local variables: 17 > 5
+moe_toolkit\trace.py:577:1: WPS231 Found function with too much cognitive complexity: 46 > 12
+moe_toolkit\trace.py:593:17: WPS226 Found string literal over-use: 'counts' 5 > 3
+moe_toolkit\trace.py:604:67: WPS110 Found wrong variable name: item
+moe_toolkit\trace.py:616:17: WPS221 Found line with high Jones Complexity: 15 > 14
+moe_toolkit\trace.py:618:51: WPS358 Found a float zero (0.0)
+moe_toolkit\trace.py:621:58: WPS358 Found a float zero (0.0)
+moe_toolkit\trace.py:631:53: WPS358 Found a float zero (0.0)
+moe_toolkit\trace.py:632:27: WPS529 Found implicit `.get()` dict usage
+moe_toolkit\trace.py:635:21: WPS111 Found too short name: a < 2
+moe_toolkit\trace.py:636:25: WPS111 Found too short name: b < 2
+moe_toolkit\trace.py:637:25: WPS220 Found too deep nesting: 24 > 20
+moe_toolkit\trace.py:638:29: WPS220 Found too deep nesting: 28 > 20
+moe_toolkit\trace.py:639:29: WPS220 Found too deep nesting: 28 > 20
+moe_toolkit\trace.py:647:21: WPS111 Found too short name: n < 2
+moe_toolkit\trace.py:650:18: WPS358 Found a float zero (0.0)

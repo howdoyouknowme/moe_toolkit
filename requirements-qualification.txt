@@ -1,0 +1,13 @@
+# Reference Windows CPU qualification environment, Python 3.14.2.
+torch==2.16.0
+safetensors==0.8.0
+numpy==2.6.0
+transformers==4.51.3
+pytest==9.2.0
+hypothesis==6.179.0
+ruff==0.17.8
+mypy==2.5.0
+pyright==1.1.414
+flake8==7.5.0
+wemake-python-styleguide==1.9.1
+psutil==7.2.2
